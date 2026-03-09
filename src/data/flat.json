@@ -1,0 +1,78 @@
+[
+  {
+    "buildingId": "alaknanda",
+    "blockId": "A1",
+    "buildingName": "Alaknanda Block 1",
+    "flatNo": "101",
+    "bhk": "2BHK",
+    "area": "925 sqft",
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "facing": "East",
+    "status": "available",
+   
+
+    "images": [
+      "/map.jpg",
+      "https://via.placeholder.com/600x400?text=Flat+Image+2",
+      "https://via.placeholder.com/600x400?text=Flat+Image+3",
+      "https://via.placeholder.com/600x400?text=Flat+Image+4",
+      "https://via.placeholder.com/600x400?text=Flat+Image+5"
+    ]
+  },
+  {
+    "buildingId": "alaknanda",
+    "blockId": "A1",
+    "buildingName": "Alaknanda Block 1",
+    "flatNo": "102",
+    "bhk": "3BHK",
+    "area": "1250 sqft",
+    "bathrooms": 3,
+    "bedrooms": 3,
+    "facing": "West",
+    "status": "sold",
+
+    "images": [
+      "/images/flat102/living1.jpg",
+      "/images/flat102/bedroom1.jpg",
+      "/images/flat102/kitchen1.jpg",
+      "/images/flat102/bathroom1.jpg",
+      "/images/flat102/balcony1.jpg"
+    ]
+  },
+  {
+    "buildingId": "alaknanda",
+    "blockId": "A2",
+    "buildingName": "Alaknanda Block 2",
+    "flatNo": "201",
+    "bhk": "2BHK",
+    "area": "975 sqft",
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "status": "available",
+    
+   
+    "images": [
+      "https://via.placeholder.com/600x400?text=Flat+201+Image+1",
+      "https://via.placeholder.com/600x400?text=Flat+201+Image+2",
+      "https://via.placeholder.com/600x400?text=Flat+201+Image+3"
+    ]
+  },
+  {
+    "buildingId": "alaknanda",
+    "blockId": "A2",
+    "buildingName": "Alaknanda Block 2",
+    "flatNo": "202",
+    "bhk": "3BHK",
+    "area": "1350 sqft",
+    "bathrooms": 3,
+    "bedrooms": 3,
+    "facing": "South",
+    "status": "available",
+    "images": [
+      "https://via.placeholder.com/600x400?text=Flat+202+Image+1",
+      "https://via.placeholder.com/600x400?text=Flat+202+Image+2",
+      "https://via.placeholder.com/600x400?text=Flat+202+Image+3"
+    ]
+  }
+]
